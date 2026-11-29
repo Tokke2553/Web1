@@ -30,7 +30,7 @@ Se utilizó codex en VS Code para leer el enunciado y adaptar Cinebusca de la pr
 
 La aportación manual en esta iteración fue decidir conservar Cinebusca y hacer la M3 en una carpeta nueva; no se presenta la nueva implementación como código escrito a mano.
 
-## Autopsia
+## Autopsias
 
 1. Cargar el catálogo al iniciar y filtrar al escribir. Así la búsqueda se deriva del catálogo y no se repiten siete peticiones por cada consulta. La alternativa era cargar solo al enviar un formulario, como en la versión anterior; se eligió la carga inicial para mantener una interacción inmediata.
 2. Combinar duplicados por identificador de IMDb y mostrar sus categorías en una sola tarjeta. La alternativa era repetir una película por categoría. La combinación mantiene la lista más clara, aunque depende de la calidad de los identificadores recibidos.
